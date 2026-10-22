@@ -1,0 +1,104 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Luka Zivkovic": {
+      "orcid": "0000-0003-3596-3651",
+      "affiliations": [
+        {
+          "name": "University of Toronto",
+          "identifier": "https://ror.org/03dbr7087",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Krembil Brain Institute",
+          "identifier": "https://ror.org/05vagpr62",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Luka Milosevic": {
+      "orcid": "0000-0002-4051-5397",
+      "affiliations": [
+        {
+          "name": "Krembil Brain Institute"
+        },
+        {
+          "name": "KITE Research Institute"
+        },
+        {
+          "name": "University of Toronto"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22805379",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000577",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000577",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings (Zenodo 22805379) - private NEMAR copy",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "105 MB (54 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".zip"
+  ],
+  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus, and a white-matter tract target. The dataset supports distinguishing physiological stimulation-evoked potentials from oscillations induced by filtering of stimulation artifacts. It is released in BIDS format with BrainVision files converted from the original single-column CSV voltage readouts.",
+  "methods_description": "Single-channel intracranial voltage readouts were recorded at 10 kHz from GPi, STN, and white-matter tract targets during stimulation trains. Each original CSV was converted to one unscaled BrainVision float32 run. Amplifier gain, reference, filters, and stimulation parameters per file are not reported.",
+  "keywords": [
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    },
+    {
+      "term": "globus pallidus internus"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "stimulation artifact"
+    },
+    {
+      "term": "intracranial recordings"
+    },
+    {
+      "term": "filtering"
+    }
+  ],
+  "source_hash": "be666498885c0867295c2cff6de1590c4a97c30933861dafd9c4c9cc2133b2d9"
+}
