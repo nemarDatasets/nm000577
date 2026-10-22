@@ -1,0 +1,39 @@
+{
+  "Name": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings (Zenodo 22805379) - private NEMAR copy",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Luka Zivkovic",
+    "Luka Milosevic"
+  ],
+  "HowToAcknowledge": "Cite Zivkovic, L. & Milosevic, L. Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings. Zenodo, https://doi.org/10.5281/zenodo.22805379",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.22805379"
+  ],
+  "Keywords": [
+    "deep brain stimulation",
+    "evoked potentials",
+    "globus pallidus internus",
+    "subthalamic nucleus",
+    "stimulation artifact",
+    "filtering"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.22805379",
+      "DOI": "10.5281/zenodo.22805379",
+      "Version": "Zenodo record 22805379 (files as downloaded 2026-10, md5 verified)"
+    },
+    {
+      "DOI": "10.5281/zenodo.22805379",
+      "URL": "https://doi.org/10.5281/zenodo.22805379"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "c1014s7_conv_g13.py",
+      "Description": "Each release CSV (one 'Values' column at 10 kHz) written as one BrainVision float32 run, unscaled. Code in code/."
+    }
+  ]
+}

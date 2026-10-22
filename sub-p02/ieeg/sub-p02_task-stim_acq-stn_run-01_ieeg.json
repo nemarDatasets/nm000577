@@ -1,0 +1,22 @@
+{
+  "TaskName": "stim",
+  "TaskDescription": "Intracranial recording during electrical stimulation trains, used to separate filter-induced oscillations from physiological stimulation-evoked potentials (Zenodo 22805379). Recording site: subthalamic nucleus (STN), site 1 of patient p2 (release file name).",
+  "Instructions": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGPlacementScheme": "single intracranial recording site in/near the subthalamic nucleus (STN)",
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "Stimulation trains (e.g. 100 Hz) are visible as artifacts in the signal; parameters are not listed in the release (see the analysis scripts in sourcedata).",
+  "SamplingFrequency": 10000.0,
+  "RecordingDuration": 78.5239,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 1,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

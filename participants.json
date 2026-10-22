@@ -1,0 +1,11 @@
+{
+  "age": {
+    "Description": "not in the release"
+  },
+  "sex": {
+    "Description": "not in the release"
+  },
+  "target": {
+    "Description": "recording target(s) from the release folder/file names (gpi, stn, wmt)"
+  }
+}

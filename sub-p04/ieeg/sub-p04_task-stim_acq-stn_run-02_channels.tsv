@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+STN	SEEG	n/a	n/a	n/a	10000.0	n/a	n/a	good	n/a	release column 'Values' (voltage readout, unit as released; amplifier gain not stated; readouts clip at +-5) - subthalamic nucleus (STN)
