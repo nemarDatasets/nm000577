@@ -2,6 +2,7 @@
   "Name": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings (Zenodo 22805379) - private NEMAR copy",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Luka Zivkovic",

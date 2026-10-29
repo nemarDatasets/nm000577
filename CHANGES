@@ -1,2 +1,5 @@
+1.0.1 2026-10-29
+  - Converter writes unit `n/a` in the `.vhdr` headers and channels.tsv (was `V`, which the release files do not state), matching channels.tsv; the 26 annexed headers keep `V` until regenerated. README note (receipt in code/receipts/).
+
 1.0.0 2026-10
   - BIDS conversion of Zenodo 22805379 for NEMAR (convert_20261014 slice 7).

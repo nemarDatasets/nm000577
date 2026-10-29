@@ -26,7 +26,7 @@ for pn, site, loc, info in recs:
     assert lines[0] == "Values", lines[0]
     x = np.array(lines[1:], dtype=np.float64)
     sub = f"sub-p{pn:02d}"; D = os.path.join(OUT, sub, "ieeg"); stem = f"{sub}_task-stim_acq-{loc}_run-{site:02d}"
-    r = write_run(D, stem, x[:, None], FS, [f"{loc.upper()}"], ["V"], ["SEEG"], {
+    r = write_run(D, stem, x[:, None], FS, [f"{loc.upper()}"], ["n/a"], ["SEEG"], {
         "TaskName": "stim",
         "TaskDescription": "Intracranial recording during electrical stimulation trains, used to separate filter-induced oscillations from physiological stimulation-evoked potentials (Zenodo 22805379). Recording site: " + LOC[loc] + f", site {site} of patient p{pn} (release file name).",
         "Instructions": "n/a", "PowerLineFrequency": "n/a", "SoftwareFilters": "n/a", "HardwareFilters": "n/a",
@@ -63,7 +63,7 @@ patients p11-p18), subthalamic nucleus (`acq-stn`, p1-p5) and a white-matter tra
 CSV files `<loc>/p<patient>_s<site>_<loc>.csv` (column `Values`, "voltage readouts only"; sampling rate 10 kHz per the Zenodo description).
 Subjects keep the release patient numbers (`sub-pNN`), the site number is the run.
 
-Values are written unscaled (unit V as released; the amplifier gain is not stated and readouts clip at +-5). Stimulation trains are visible as
+Values are written unscaled (unit n/a: the release states no unit; the amplifier gain is not stated and readouts clip at +-5). Stimulation trains are visible as
 artifacts; the authors' detection code (figure*_analysis.py) is kept in `sourcedata/zenodo-22805379/`. Not in the release: electrode type and
 coordinates, reference, filters, stimulation parameters per file, participant age/sex, line frequency.
 """, changes_note="BIDS conversion of Zenodo 22805379 for NEMAR (convert_20261014 slice 7).")
