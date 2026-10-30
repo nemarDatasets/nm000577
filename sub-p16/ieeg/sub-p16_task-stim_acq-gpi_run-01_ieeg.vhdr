@@ -1,1 +1,17 @@
-../../.git/annex/objects/pz/Z7/SHA256E-s410--30c70c46be5f0a499bfb0154375a52b2ac50c70d269d75f1679c03cc59204583.vhdr/SHA256E-s410--30c70c46be5f0a499bfb0154375a52b2ac50c70d269d75f1679c03cc59204583.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; c1014s7_conv_g13.py: gpi/p16_s1_gpi.csv Values -> float32
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-p16_task-stim_acq-gpi_run-01_ieeg.eeg
+MarkerFile=sub-p16_task-stim_acq-gpi_run-01_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=1
+SamplingInterval=100.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=GPI,,1.0,n/a

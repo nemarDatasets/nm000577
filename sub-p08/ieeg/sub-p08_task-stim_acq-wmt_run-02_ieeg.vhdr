@@ -1,1 +1,17 @@
-../../.git/annex/objects/jq/pq/SHA256E-s409--c5e91a418892830988eed2b47544eeb422a9b289b54c9869418c11b453f35a35.vhdr/SHA256E-s409--c5e91a418892830988eed2b47544eeb422a9b289b54c9869418c11b453f35a35.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; c1014s7_conv_g13.py: wmt/p8_s2_wmt.csv Values -> float32
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-p08_task-stim_acq-wmt_run-02_ieeg.eeg
+MarkerFile=sub-p08_task-stim_acq-wmt_run-02_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=1
+SamplingInterval=100.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=WMT,,1.0,n/a

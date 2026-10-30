@@ -1,1 +1,17 @@
-../../.git/annex/objects/Q1/5G/SHA256E-s409--80b1c50168ebf40a6f30d1511233c41a3bcad78423a411d0074f3abfdb9223ec.vhdr/SHA256E-s409--80b1c50168ebf40a6f30d1511233c41a3bcad78423a411d0074f3abfdb9223ec.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; c1014s7_conv_g13.py: stn/p1_s1_stn.csv Values -> float32
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-p01_task-stim_acq-stn_run-01_ieeg.eeg
+MarkerFile=sub-p01_task-stim_acq-stn_run-01_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=1
+SamplingInterval=100.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=STN,,1.0,n/a

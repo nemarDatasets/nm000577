@@ -1,4 +1,5 @@
 1.0.1 2026-10-29
+  - .vhdr unit fields set to the channels.tsv units (n/a) in 26 headers (26 channel lines; plain git files, data unchanged).
   - Converter writes unit `n/a` in the `.vhdr` headers and channels.tsv (was `V`, which the release files do not state), matching channels.tsv; the 26 annexed headers keep `V` until regenerated. README note (receipt in code/receipts/).
 
 1.0.0 2026-10
