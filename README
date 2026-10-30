@@ -34,3 +34,10 @@ coordinates, reference, filters, stimulation parameters per file, participant ag
 ## Units correction (2026-10)
 
 The STN channel was labelled `V` in channels.tsv (the release calls the column "voltage readouts"). Read as volts, the median channel standard deviation is about 0.6 V and the readouts clip at +-5. That is the input range of an acquisition device, not a tissue potential: subthalamic LFPs are in the microvolt range. The amplifier gain is not stated in the release, so the true scale cannot be derived. The channel is now labelled `n/a` in channels.tsv. The stored values are unchanged, and relative amplitudes within a recording are unaffected.
+
+The release files state no unit: each CSV has the single column header `Values`, and no axis label, comment or string
+in the authors' scripts in `sourcedata/` gives an amplitude unit. "unit V as released" above means the stored numbers,
+not a stated unit.
+The 26 annexed `.vhdr` headers still declare `V`, so MNE reads the stored numbers as volts while channels.tsv says `n/a`.
+The converter (`code/c1014s7_conv_g13.py`) writes `n/a` in both, which MNE reads with scale 1; the headers in this copy
+keep `V` until they are regenerated. Receipt: `code/receipts/2026-10-29_vhdr-units-na.md`.
