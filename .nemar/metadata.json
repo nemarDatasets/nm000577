@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings (Zenodo 22805379) - private NEMAR copy",
+  "title": "Intracranial stimulation-evoked potentials and filter-induced oscillations",
   "description": "This dataset contains intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus, and a white-matter tract target. It supports differentiating filter-induced oscillations from physiological stimulation-evoked potentials, with stimulation trains visible as artifacts. The data are converted to BIDS in BrainVision format; amplitude units and amplifier gain are not stated in the original release.",
   "methods_description": "Single-channel intracranial voltage readouts were recorded at 10 kHz during deep brain stimulation from the globus pallidus internus, subthalamic nucleus, and a white-matter tract. The original CSV files were converted to unscaled BrainVision float32 runs, one per recording. Electrode type, coordinates, reference, filter settings, and per-file stimulation parameters are not available.",
   "license": "CC-BY-4.0",

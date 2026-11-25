@@ -1,8 +1,8 @@
 {
-  "Name": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings (Zenodo 22805379) - private NEMAR copy",
+  "Name": "Intracranial stimulation-evoked potentials and filter-induced oscillations",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Luka Zivkovic",
@@ -10,7 +10,8 @@
   ],
   "HowToAcknowledge": "Cite Zivkovic, L. & Milosevic, L. Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings. Zenodo, https://doi.org/10.5281/zenodo.22805379",
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.22805379"
+    "https://doi.org/10.5281/zenodo.22805379",
+    "https://doi.org/10.1016/j.neurom.2026.10.005"
   ],
   "Keywords": [
     "deep brain stimulation",
@@ -36,5 +37,8 @@
       "Name": "c1014s7_conv_g13.py",
       "Description": "Each release CSV (one 'Values' column at 10 kHz) written as one BrainVision float32 run, unscaled. Code in code/."
     }
+  ],
+  "EthicsApprovals": [
+    "University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005)."
   ]
 }

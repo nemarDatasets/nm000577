@@ -47,3 +47,7 @@ keep `V` until they are regenerated. Receipt: `code/receipts/2026-10-29_vhdr-uni
 - BrainVision headers (Oct 2026): the 26 `.vhdr` headers still gave the converter's default unit (V / uV) after channels.tsv
   `units` was set to n/a; their unit fields now repeat channels.tsv (26 channel lines set to n/a; data unchanged). The headers
   are plain git text files (the deposited header, verified against its annex key, with only the unit fields changed).
+
+## Ethics
+
+University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005).
