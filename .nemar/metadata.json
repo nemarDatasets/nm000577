@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial stimulation-evoked potentials and filter-induced oscillations",
-  "description": "This dataset contains intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus, and a white-matter tract target. It supports differentiating filter-induced oscillations from physiological stimulation-evoked potentials, with stimulation trains visible as artifacts. The data are converted to BIDS in BrainVision format; amplitude units and amplifier gain are not stated in the original release.",
-  "methods_description": "Single-channel intracranial voltage readouts were recorded at 10 kHz during deep brain stimulation from the globus pallidus internus, subthalamic nucleus, and a white-matter tract. The original CSV files were converted to unscaled BrainVision float32 runs, one per recording. Electrode type, coordinates, reference, filter settings, and per-file stimulation parameters are not available.",
+  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus, and a white-matter tract target. The data contain stimulation trains and stimulation-evoked potentials, and support differentiating filter-induced oscillations from physiological stimulation-evoked potentials. Recordings are released as BIDS-formatted BrainVision files converted from single-column CSV voltage readouts.",
+  "methods_description": "Single-channel intracranial recordings were acquired at 10 kHz from the globus pallidus internus, subthalamic nucleus, or a white-matter tract target. Written informed consent was obtained and the study was approved by the University Health Network Research Ethics Board. Electrode details, reference, filter settings, and stimulation parameters per file are not reported, and the amplifier gain is not stated.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,9 +52,7 @@
       "term": "globus pallidus internus"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "stimulation artifact"
@@ -63,7 +61,7 @@
       "term": "filtering"
     },
     {
-      "term": "intracranial recordings"
+      "term": "intracranial recording"
     }
   ],
   "related_identifiers": [
@@ -80,6 +78,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000577",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neurom.2026.10.005",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -99,7 +102,8 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "c27878fbc2068a63a42f9b7c25fd80afc8ef7e410e15a234533a6783e3622614"
+  "source_hash": "dcff974e2b132528e594b14afc3c8d6c570bcae5743aed06d16278f0da72897d"
 }
