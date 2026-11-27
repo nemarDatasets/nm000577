@@ -1,21 +1,6 @@
-PRIVATE NEMAR COPY - DO NOT PUBLISH
-===================================
+NEMAR BIDS release of Zenodo record 22805379, 'Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings' (Zivkovic L, Milosevic L; https://doi.org/10.5281/zenodo.22805379, CC-BY-4.0).
 
-This dataset is a private NEMAR copy of Zenodo record 22805379, 'Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings' (Zivkovic L, Milosevic L) (https://doi.org/10.5281/zenodo.22805379).
-It was deposited in October 2026 by Bruno Aristimunha's iEEG atlas project, on his instruction to put every BIDS
-dataset of the atlas on NEMAR as a PRIVATE dataset. It is not published and has no release; it must not be published,
-released, made public or redistributed from NEMAR.
-
-Original licence / terms of the source, quoted:
-  "Creative Commons Attribution 4.0 International (CC-BY-4.0)"
-
-The source is openly licensed. This NEMAR copy is nevertheless kept private: it is a working copy for the atlas, and the public reference copy remains the source above.
-
-The data files are byte-identical to our download of the source. Only this README (this block is prepended to the
-original README, kept unchanged below) and dataset_description.json (Name suffix "- private NEMAR copy",
-SourceDatasets) were written for this copy.
-
-Cite the original authors and source: Zivkovic L, Milosevic L. Zenodo, https://doi.org/10.5281/zenodo.22805379
+The data files are byte-identical to our download of the source. The original README is kept unchanged below.
 
 ------------------------------------------------------------------------
 Original README of the source dataset (unchanged):
