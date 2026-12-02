@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings",
-  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus and a white-matter tract target. The recordings contain stimulation trains visible as artifacts and support work on distinguishing filter-induced oscillations from physiological stimulation-evoked potentials. This is a BIDS conversion of a Zenodo release, with values stored unscaled because the amplifier gain is not stated.",
-  "methods_description": "Single-channel intracranial recordings were acquired at 10 kHz from GPi, STN and white-matter tract targets during stimulation. Each release CSV (single 'Values' column) was converted to one BrainVision float32 iEEG run, unscaled, with channel units set to n/a. Participants gave written informed consent under University Health Network Research Ethics Board approval.",
+  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, sampled at 10 kHz with one channel per recording. Targets are the globus pallidus internus, the subthalamic nucleus and a white-matter tract. The dataset supports work on distinguishing filter-induced oscillations from physiological stimulation-evoked potentials, and on stimulation artifacts. It is a BIDS conversion of a Zenodo release, with BrainVision iEEG files in unscaled units.",
+  "methods_description": "26 single-channel intracranial recordings were acquired at 10 kHz from the globus pallidus internus, the subthalamic nucleus and a white-matter tract target. Stimulation trains appear as artifacts in the recordings. Each released CSV of voltage readouts was converted to a BrainVision float32 iEEG run. The amplifier gain is not stated, so values are stored unscaled with units set to n/a.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,5 +107,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "cf57cfdb5b8b204efca823f4785fe6a031e0726f425e4109c85d8bcbe51fad53"
+  "source_hash": "1fa4b50a327ee22e17dbdf032c7e4564a3daef69e3990c5be1e09b90183fb2f3"
 }
