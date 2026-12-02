@@ -1,8 +1,8 @@
 {
-  "Name": "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)",
+  "Name": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-4.0",
   "Authors": [
     "Luka Zivkovic",
@@ -26,10 +26,6 @@
       "URL": "https://doi.org/10.5281/zenodo.22805379",
       "DOI": "10.5281/zenodo.22805379",
       "Version": "Zenodo record 22805379 (files as downloaded 2026-10, md5 verified)"
-    },
-    {
-      "DOI": "10.5281/zenodo.22805379",
-      "URL": "https://doi.org/10.5281/zenodo.22805379"
     }
   ],
   "GeneratedBy": [

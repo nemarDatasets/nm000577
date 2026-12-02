@@ -1,3 +1,8 @@
+1.0.4 2026-12-02
+  - dataset_description.json and README: aligned Name and H1 with exact upstream Zenodo 22805379 title and deduplicated SourceDatasets.
+  - README: reconciled .vhdr unit note (all 26 headers use n/a since 1.0.1), added Conversion section, and removed false no-licence boilerplate for this CC-BY-4.0 release.
+  - No recording or data file changed; Version set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-02
   - Enrichment: Name 'Intracranial stimulation-evoked potentials and filter-induced oscillations' -> author title.
   - Enrichment: README citation section.

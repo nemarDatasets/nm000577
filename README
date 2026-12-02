@@ -1,11 +1,4 @@
-NEMAR BIDS release of Zenodo record 22805379, 'Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings' (Zivkovic L, Milosevic L; https://doi.org/10.5281/zenodo.22805379, CC-BY-4.0).
-
-The data files are byte-identical to our download of the source. The original README is kept unchanged below.
-
-------------------------------------------------------------------------
-Original README of the source dataset (unchanged):
-
-# Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)
+# Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings
 
 18 patients, 26 recordings (0.45 h) at 10 kHz, one channel each, from the globus pallidus internus (`acq-gpi`,
 patients p11-p18), subthalamic nucleus (`acq-stn`, p1-p5) and a white-matter tract target (`acq-wmt`, p6-p10), released as single-column
@@ -23,9 +16,7 @@ The STN channel was labelled `V` in channels.tsv (the release calls the column "
 The release files state no unit: each CSV has the single column header `Values`, and no axis label, comment or string
 in the authors' scripts in `sourcedata/` gives an amplitude unit. "unit V as released" above means the stored numbers,
 not a stated unit.
-The 26 annexed `.vhdr` headers still declare `V`, so MNE reads the stored numbers as volts while channels.tsv says `n/a`.
-The converter (`code/c1014s7_conv_g13.py`) writes `n/a` in both, which MNE reads with scale 1; the headers in this copy
-keep `V` until they are regenerated. Receipt: `code/receipts/2026-10-29_vhdr-units-na.md`.
+All 26 `.vhdr` headers were updated in version 1.0.1 to declare `n/a` (matching `channels.tsv` and `code/c1014s7_conv_g13.py`), so MNE reads the stored values with scale 1. Receipt: `code/receipts/2026-10-29_vhdr-units-na.md`.
 
 ## Review notes (Oct 2026, fix-all follow-up)
 
@@ -39,13 +30,17 @@ University Health Network Research Ethics Board; written informed consent from a
 
 ## Citation and contact
 
-Luka Zivkovic, Luka Milosevic. "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)". https://doi.org/10.5281/zenodo.22805379. This deposit is a signal-identical BIDS conversion of that release.
+Luka Zivkovic, Luka Milosevic. "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings". Zenodo, https://doi.org/10.5281/zenodo.22805379 (CC-BY-4.0); related publication: https://doi.org/10.1016/j.neurom.2026.10.005. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+- Converted from Zenodo record 22805379 (`sourcedata/zenodo-22805379/`) via `code/c1014s7_conv_g13.py`: each single-column CSV (`Values` at 10 kHz) is written unscaled as one BrainVision float32 iEEG run (`sub-pNN/ieeg/`), with channel units set to `n/a` in both `.vhdr` headers and `_channels.tsv`.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005)..
+- Licence recorded for this deposit: CC-BY-4.0, matching Zenodo record 10.5281/zenodo.22805379 (CC-BY-4.0).
+- Ethics approvals recorded in dataset_description.json: University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005).
 
 ## At a glance
 
-- 18 participant(s); task(s): stim (conversion is signal-identical; details in Conversion below).
+- 18 participant(s); 26 BrainVision iEEG recording(s); task(s): stim; sampling 10000 Hz (conversion is signal-identical; details in Conversion above).
