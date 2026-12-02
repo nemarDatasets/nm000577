@@ -1,8 +1,8 @@
 {
-  "Name": "Intracranial stimulation-evoked potentials and filter-induced oscillations",
+  "Name": "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Luka Zivkovic",

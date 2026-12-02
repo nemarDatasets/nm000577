@@ -36,3 +36,16 @@ keep `V` until they are regenerated. Receipt: `code/receipts/2026-10-29_vhdr-uni
 ## Ethics
 
 University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005).
+
+## Citation and contact
+
+Luka Zivkovic, Luka Milosevic. "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)". https://doi.org/10.5281/zenodo.22805379. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: University Health Network Research Ethics Board; written informed consent from all participants (Zivkovic et al. 2026, Neuromodulation, doi:10.1016/j.neurom.2026.10.005)..
+
+## At a glance
+
+- 18 participant(s); task(s): stim (conversion is signal-identical; details in Conversion below).
