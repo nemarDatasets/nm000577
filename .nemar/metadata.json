@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)",
-  "description": "Intracranial single-channel recordings sampled at 10 kHz from 18 patients undergoing deep brain stimulation, targeting the globus pallidus internus, subthalamic nucleus and a white-matter tract. The recordings contain stimulation trains and associated artifacts. They support work on separating filter-induced oscillations from physiological stimulation-evoked potentials. This is a BIDS conversion of a Zenodo release; the stored values are unscaled and the amplifier gain is not stated.",
-  "methods_description": "Single-channel voltage readouts were recorded at 10 kHz from 26 recordings (about 0.45 h in total) in 18 patients. Targets were the globus pallidus internus, subthalamic nucleus and a white-matter tract. Each release CSV was converted to a BrainVision float32 run without rescaling. Electrode type, reference, filter settings and per-file stimulation parameters are not reported.",
+  "title": "Differentiating filter-induced oscillations from physiological stimulation-evoked potentials in intracranial recordings",
+  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus and a white-matter tract target. The recordings contain stimulation trains visible as artifacts and support work on distinguishing filter-induced oscillations from physiological stimulation-evoked potentials. This is a BIDS conversion of a Zenodo release, with values stored unscaled because the amplifier gain is not stated.",
+  "methods_description": "Single-channel intracranial recordings were acquired at 10 kHz from GPi, STN and white-matter tract targets during stimulation. Each release CSV (single 'Values' column) was converted to one BrainVision float32 iEEG run, unscaled, with channel units set to n/a. Participants gave written informed consent under University Health Network Research Ethics Board approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,6 +39,9 @@
   },
   "keywords": [
     {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
@@ -49,13 +52,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
     },
     {
-      "term": "intracranial recordings"
-    },
-    {
       "term": "globus pallidus internus"
     },
     {
-      "term": "subthalamic nucleus"
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "stimulation artifact"
@@ -105,5 +107,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "2f2d98c4db3e412996208034b5ac5ba40043ca73f68fa477211df85392c825d4"
+  "source_hash": "cf57cfdb5b8b204efca823f4785fe6a031e0726f425e4109c85d8bcbe51fad53"
 }
