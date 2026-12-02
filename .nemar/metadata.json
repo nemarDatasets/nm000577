@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Intracranial stimulation-evoked potentials and filter-induced oscillations",
-  "description": "Intracranial recordings from 18 patients undergoing deep brain stimulation, comprising 26 single-channel recordings sampled at 10 kHz from the globus pallidus internus, subthalamic nucleus, and a white-matter tract target. The data contain stimulation trains and stimulation-evoked potentials, and support differentiating filter-induced oscillations from physiological stimulation-evoked potentials. Recordings are released as BIDS-formatted BrainVision files converted from single-column CSV voltage readouts.",
-  "methods_description": "Single-channel intracranial recordings were acquired at 10 kHz from the globus pallidus internus, subthalamic nucleus, or a white-matter tract target. Written informed consent was obtained and the study was approved by the University Health Network Research Ethics Board. Electrode details, reference, filter settings, and stimulation parameters per file are not reported, and the amplifier gain is not stated.",
+  "title": "Stimulation-evoked potentials vs filter-induced oscillations (Zenodo 22805379)",
+  "description": "Intracranial single-channel recordings sampled at 10 kHz from 18 patients undergoing deep brain stimulation, targeting the globus pallidus internus, subthalamic nucleus and a white-matter tract. The recordings contain stimulation trains and associated artifacts. They support work on separating filter-induced oscillations from physiological stimulation-evoked potentials. This is a BIDS conversion of a Zenodo release; the stored values are unscaled and the amplifier gain is not stated.",
+  "methods_description": "Single-channel voltage readouts were recorded at 10 kHz from 26 recordings (about 0.45 h in total) in 18 patients. Targets were the globus pallidus internus, subthalamic nucleus and a white-matter tract. Each release CSV was converted to a BrainVision float32 run without rescaling. Electrode type, reference, filter settings and per-file stimulation parameters are not reported.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -49,6 +49,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
     },
     {
+      "term": "intracranial recordings"
+    },
+    {
       "term": "globus pallidus internus"
     },
     {
@@ -59,9 +62,6 @@
     },
     {
       "term": "filtering"
-    },
-    {
-      "term": "intracranial recording"
     }
   ],
   "related_identifiers": [
@@ -105,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "dcff974e2b132528e594b14afc3c8d6c570bcae5743aed06d16278f0da72897d"
+  "source_hash": "2f2d98c4db3e412996208034b5ac5ba40043ca73f68fa477211df85392c825d4"
 }
